@@ -16,7 +16,7 @@ It is particularly useful for identifying newly installed services whose executa
 
 ## Data Source
 
-- Dataset: `microsoft_windows_raw`
+- Dataset: `microsoft_windows_event_logs`
 - Event ID: `7045` – A new service was installed in the system.
 
 ### Relevant Fields
@@ -31,7 +31,7 @@ It is particularly useful for identifying newly installed services whose executa
 ## XQL Query
 
 ```xql
-dataset = microsoft_windows_raw
+dataset = microsoft_windows_event_logs
 
 | filter event_id = "7045"
 | alter ServiceT = event_data -> StartType
