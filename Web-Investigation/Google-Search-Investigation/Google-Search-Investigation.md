@@ -73,4 +73,20 @@ dataset = proxy_logs
 | alter search_value = replace(search_value, "%D7%9E", "מ")
 | alter search_value = replace(search_value, "%D7%9F", "נ")
 | alter search_value = replace(search_value, "%D7%A1", "ס")
-| alter search_value = replace(search_value, "%
+| alter search_value = replace(search_value, "%D7%A2", "ע")
+| alter search_value = replace(search_value, "%D7%A4", "פ")
+| alter search_value = replace(search_value, "%D7%A6", "צ")
+| alter search_value = replace(search_value, "%D7%A7", "ק")
+| alter search_value = replace(search_value, "%D7%A8", "ר")
+| alter search_value = replace(search_value, "%D7%A9", "ש")
+| alter search_value = replace(search_value, "%D7%AA", "ת")
+
+/* Final Hebrew letters */
+| alter search_value = replace(search_value, "%D7%9A", "ך")
+| alter search_value = replace(search_value, "%D7%9D", "ם")
+| alter search_value = replace(search_value, "%D7%9F", "ן")
+| alter search_value = replace(search_value, "%D7%A3", "ף")
+| alter search_value = replace(search_value, "%D7%A5", "ץ")
+
+
+| fields _time ,c_ip as IP,cs_userdn as Src_User,search_value 
