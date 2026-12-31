@@ -9,7 +9,7 @@ It helps SOC analysts identify and inspect script content executed through WMI, 
 Use this query when investigating suspicious WMI activity on an endpoint and you need to identify the actual script content submitted for execution.
 
 ## Data Source
-- Dataset: `microsoft_amsi_raw`
+- Dataset: `microsoft_amsi_event_logs`
 - Relevant fields:
   - `content`: Captured script content.
   - `SubjectUserName`: Associated username.
@@ -18,7 +18,7 @@ Use this query when investigating suspicious WMI activity on an endpoint and you
 ## XQL Query
 
 ```xql
-dataset = microsoft_amsi_raw
+dataset = microsoft_amsi_event_logs
 | filter host_name contains $endpoint
 | alter script = json_extract_scalar(to_json_string(event_data), "$.content")
 | alter User = json_extract_scalar(to_json_string(event_data), "$.SubjectUserName")
