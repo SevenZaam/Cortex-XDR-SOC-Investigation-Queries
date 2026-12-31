@@ -1,0 +1,1 @@
+# Cortex-XDR-SOC-Investigation-Queries
