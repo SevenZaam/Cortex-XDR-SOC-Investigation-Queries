@@ -44,3 +44,6 @@ Provides visibility into PowerShell script execution and its associated command-
 The optional `Win32_Process` filter can be enabled to narrow results to script blocks containing this specific WMI class.
 
 Event ID 4104 records PowerShell script block content, but does not independently establish that WMI initiated its execution. Additional process and parent-child relationship analysis may be required.
+
+
+![image alt](https://github.com/SevenZaam/Cortex-XDR-SOC-Investigation-Queries/blob/57ae48a80b69943956ad43b6f7992bdeae135fda/Process-Investigation/WMI-Script-Investigation/WMI-Dashboard-Mockup.png)
