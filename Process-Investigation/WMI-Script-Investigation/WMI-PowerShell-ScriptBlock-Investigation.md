@@ -9,7 +9,7 @@ It helps analysts identify and examine PowerShell scripts executed during suspic
 Use this query when investigating suspicious WMI activity and you need additional visibility into PowerShell script execution, particularly when WMI is suspected of being used to launch PowerShell commands.
 
 ## Data Source
-- Dataset: `microsoft_windows_raw`
+- Dataset: `microsoft_windows_event_logs`
 - Event ID: `4104` – PowerShell Script Block Logging.
 - Relevant fields:
   - `SubjectUserName`: Associated username.
@@ -19,7 +19,7 @@ Use this query when investigating suspicious WMI activity and you need additiona
 ## XQL Query
 
 ```xql
-dataset = microsoft_windows_raw
+dataset = microsoft_windows_event_logs
 | filter host_name contains $endpoint
 | filter event_id = "4104"
 | alter User = json_extract_scalar(to_json_string(event_data), "$.SubjectUserName")
