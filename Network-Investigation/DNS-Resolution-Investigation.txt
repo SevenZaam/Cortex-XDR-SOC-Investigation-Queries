@@ -83,3 +83,6 @@ This query provides contextual visibility into DNS activity and helps analysts:
 - The resolved IP address is not necessarily the DNS server IP. `action_remote_ip` is displayed separately as `DNS_Server_IP`.
 - DNS resolution does not independently prove that a subsequent connection to the resolved IP occurred.
 - Additional network connection telemetry should be correlated to establish whether communication with the resolved IP actually took place.
+
+
+
