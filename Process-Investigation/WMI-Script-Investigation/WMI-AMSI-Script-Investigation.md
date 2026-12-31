@@ -41,3 +41,6 @@ Provides visibility into script content associated with WMI activity, helping an
 
 ## Notes
 The optional `Win32_Process` filter can be enabled to narrow results to scripts containing this specific WMI class. It is not enabled by default.
+
+
+![image alt](https://github.com/SevenZaam/Cortex-XDR-SOC-Investigation-Queries/blob/57ae48a80b69943956ad43b6f7992bdeae135fda/Process-Investigation/WMI-Script-Investigation/WMI-Dashboard-Mockup.png)
