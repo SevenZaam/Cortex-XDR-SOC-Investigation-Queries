@@ -34,19 +34,12 @@ It is particularly useful for identifying newly installed services whose executa
 dataset = microsoft_windows_raw
 
 | filter event_id = "7045"
-
 | alter ServiceT = event_data -> StartType
-
 | alter FullImagePath = event_data -> ImagePath
-
 | alter NoQuote = arrayindex(regextract(FullImagePath , "^."),0)
-
 | filter (NoQuote != """\"""") 
-
 | alter PathUntillStuffix = arrayindex(regextract(FullImagePath , "^(.*?\.(?:exe|sys))") ,0)
-
 | filter (PathUntillStuffix contains " ")
-
 | fields host_name , PathUntillStuffix ,ServiceT ,*
 ```
 
