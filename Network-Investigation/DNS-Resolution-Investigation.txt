@@ -84,5 +84,5 @@ This query provides contextual visibility into DNS activity and helps analysts:
 - DNS resolution does not independently prove that a subsequent connection to the resolved IP occurred.
 - Additional network connection telemetry should be correlated to establish whether communication with the resolved IP actually took place.
 
-![DNS Investigation Dashboard](DNS-Dashboard-Mockup.png)
+![image alt](https://github.com/SevenZaam/Cortex-XDR-SOC-Investigation-Queries/blob/f4a19096e9f1f202317be01feb32051338874aeb/Network-Investigation/DNS-Dashboard-Mockups.png)
 
