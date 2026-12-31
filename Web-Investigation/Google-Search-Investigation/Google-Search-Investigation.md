@@ -1,4 +1,4 @@
-# Google Search Investigation – Symantec SWG
+# Google Search Investigation
 
 ## Purpose
 
@@ -16,7 +16,7 @@ It is particularly useful when an investigation requires understanding the actua
 
 ## Data Source
 
-- Dataset: `symantec_swg_raw`
+- Dataset: `Proxy_logs`
 - Relevant fields:
   - `c_ip`: Client source IP address.
   - `cs_userdn`: User distinguished name.
@@ -28,7 +28,7 @@ It is particularly useful when an investigation requires understanding the actua
 ## XQL Query
 
 ```xql
-dataset = symantec_swg_raw
+dataset = proxy_logs
 
 | filter c_ip IN($IP) and cs_userdn IN($USER)
 
